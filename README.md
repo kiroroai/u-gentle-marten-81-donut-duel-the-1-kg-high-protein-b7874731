@@ -19,4 +19,4 @@ Run it with:
 python3 main.py
 ```
 
-The output is 886 characters of UTF-8 text, identical on every run.
+The output is 934 characters of UTF-8 text, identical on every run.
